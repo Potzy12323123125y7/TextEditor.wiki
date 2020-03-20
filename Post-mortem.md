@@ -1,6 +1,6 @@
-#Rapport
+# Rapport
 
-##Inledning
+## Inledning
 Arbets syfte var att göra en notepad i java. Det här gjordes med Inelij IDEAs GUI grej. GUI grejen gjorde det möjligt att lättare kunna flytta runt och designa våra notepads. Den gjorde det även möjligt för oss att enkelt koda en action listener. Själv ville jag göra en notepad med så många olika funktioner som jag kunde hinna.
 
 ## Bakgrund 
